@@ -14,9 +14,6 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
     rel="stylesheet" />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-    rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">
     tailwind.config = {
@@ -101,24 +98,44 @@
   class="bg-background text-on-background font-body selection:bg-primary-container selection:text-on-primary-container">
   <!-- Top Navigation Shell -->
   <nav
-    class="fixed top-0 w-full flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto bg-[#fafaf5]/80 dark:bg-[#1a1c19]/80 backdrop-blur-xl z-50 no-border tonal-shift">
-    <div class="font-serif text-xl font-bold uppercase tracking-widest text-[#17341d] dark:text-[#f4f4ef]">
-      GRANT CHUDLEIGH
-    </div>
-    <div class="hidden md:flex items-center gap-x-8 font-serif text-sm tracking-tight">
-      <a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300"
-        href="#heritage">Heritage</a>
-      <a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300"
-        href="#imports">Chud Imports</a>
-      <a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300"
-        href="#commodities">Commodities</a>
-      <a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300"
-        href="#logistics">Logistics</a>
-      <a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300"
-        href="#contact">Contact</a>
-    </div>
-    <div class="md:hidden">
-      <span class="material-symbols-outlined text-primary cursor-pointer">menu</span>
+    class="fixed top-0 inset-x-0 z-50 border-b border-[#17341d]/5 bg-[#fafaf5]/90 dark:bg-[#1a1c19]/90 dark:border-white/5 backdrop-blur-xl">
+    <div class="max-w-screen-2xl mx-auto flex justify-between items-center px-6 sm:px-8 py-5 md:py-6">
+      <a class="font-serif text-xl font-bold uppercase tracking-widest text-[#17341d] dark:text-[#f4f4ef] focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 rounded-sm"
+        href="#">GRANT CHUDLEIGH</a>
+      <div class="hidden md:flex items-center gap-x-8 font-serif text-sm tracking-tight">
+        <a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300"
+          href="#heritage">Heritage</a>
+        <a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300"
+          href="#imports">Chud Imports</a>
+        <a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300"
+          href="#commodities">Commodities</a>
+        <a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300"
+          href="#logistics">Logistics</a>
+        <a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300"
+          href="#contact">Contact</a>
+      </div>
+      <details class="md:hidden relative group">
+        <summary
+          class="list-none cursor-pointer text-[#17341d] dark:text-[#f4f4ef] [&::-webkit-details-marker]:hidden focus:outline-none focus-visible:ring-2 focus-visible:ring-primary/40 rounded-sm p-1 -m-1"
+          aria-label="Open navigation menu">
+          <span class="material-symbols-outlined align-middle" aria-hidden="true">menu</span>
+        </summary>
+        <div
+          class="absolute right-0 top-full mt-3 min-w-[220px] rounded-lg border border-outline/15 bg-surface-container-lowest/95 py-3 shadow-lg backdrop-blur-md dark:bg-[#1c313a]/95">
+          <div class="flex flex-col gap-1 px-2 font-serif text-sm tracking-tight">
+            <a class="rounded-md px-3 py-2 text-[#17341d]/80 hover:bg-primary/5 hover:text-[#17341d] dark:text-[#f4f4ef]/80 dark:hover:bg-white/5 dark:hover:text-[#f4f4ef]"
+              href="#heritage">Heritage</a>
+            <a class="rounded-md px-3 py-2 text-[#17341d]/80 hover:bg-primary/5 hover:text-[#17341d] dark:text-[#f4f4ef]/80 dark:hover:bg-white/5 dark:hover:text-[#f4f4ef]"
+              href="#imports">Chud Imports</a>
+            <a class="rounded-md px-3 py-2 text-[#17341d]/80 hover:bg-primary/5 hover:text-[#17341d] dark:text-[#f4f4ef]/80 dark:hover:bg-white/5 dark:hover:text-[#f4f4ef]"
+              href="#commodities">Commodities</a>
+            <a class="rounded-md px-3 py-2 text-[#17341d]/80 hover:bg-primary/5 hover:text-[#17341d] dark:text-[#f4f4ef]/80 dark:hover:bg-white/5 dark:hover:text-[#f4f4ef]"
+              href="#logistics">Logistics</a>
+            <a class="rounded-md px-3 py-2 text-[#17341d]/80 hover:bg-primary/5 hover:text-[#17341d] dark:text-[#f4f4ef]/80 dark:hover:bg-white/5 dark:hover:text-[#f4f4ef]"
+              href="#contact">Contact</a>
+          </div>
+        </div>
+      </details>
     </div>
   </nav>
   <main>
@@ -144,9 +161,9 @@
         </div>
         <div class="md:col-span-5 relative">
           <div class="aspect-[4/5] bg-surface-container-high overflow-hidden rounded-xl shadow-2xl relative">
-            <img alt="Australian Agriculture"
+            <img alt="Combine harvester in a golden wheat field at sunrise, New South Wales"
               class="w-full h-full object-cover grayscale-[0.2] hover:scale-105 transition-transform duration-700"
-              data-alt="dramatic wide-angle shot of a classic green combine harvester in a vast golden wheat field during a misty sunrise in New South Wales"
+              decoding="async" fetchpriority="high"
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcqyUif8OrO657sfSs_Cx9sI1Pk6U3UbpWLtM-ex5fEy5Yd5xFtm5eza2WwGc0Ze9DJpt4aay2OO6v64TtOAD132VyPpJlzSdsnH5QyeC26pQTZBXe1I1jzT2wy7DYnzLf4PC6AO0i1YmQVy0k2NNH0AOKAMYh0JAvZAkdJ33EwkAoTXbYwd6E0szX2E8fekhX-dV14o-8E8Ix7cGoTyCAdFdJq8LsYOPgJiG_HBuS_em0rn1ttOY-wwiQPujcFk2b7IF24ZKzD5g" />
             <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
           </div>
@@ -160,7 +177,7 @@
       </div>
     </section>
     <!-- Heritage & History Section -->
-    <section class="py-24 px-8 bg-surface-container-low" id="heritage">
+    <section class="scroll-mt-24 py-24 px-8 bg-surface-container-low" id="heritage">
       <div class="max-w-screen-2xl mx-auto">
         <div class="grid md:grid-cols-2 gap-16 items-start">
           <div>
@@ -178,32 +195,20 @@
               <span class="font-serif italic text-primary">A Legacy Built on Trust, Since 1880.</span>
             </div>
           </div>
-          <div class="grid grid-cols-2 gap-4">
-            <div class="space-y-4">
-              <div class="aspect-square bg-surface-container overflow-hidden rounded-lg">
-                <img alt="Vintage Heritage" class="w-full h-full object-cover"
-                  data-alt="vintage sepia-toned black and white photograph of an old farmhouse and wooden barn under a sprawling gum tree in rural Australia"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuD90h2y3tOSTT_rD3VXo3rDZHVUHsoWAqMUqr1Ashv02-UQj-vkNt8WrqIvlKfrXoUMzfQHivO-FO8MU6GqzIixLfnL-99MnoI9JshZQCrlmNn_Jh8vNSKeIHbBBsMW9AyPgoZ0hvlookPD61BWz18KjFkqA_7121IfqszvEeBhssDTFtQd3pzwNV3IxNcY_8pnUZDO7KAEvbX8aZhuqJC_Wf0KBB3ZVS2k7n_Aq0ZIvkSnx9fcqW2VIFO-iqEirGOFphqNJNyiJ5A" />
+          <div class="flex justify-center md:justify-end pt-8 md:pt-0 md:sticky md:top-28">
+            <figure class="w-full max-w-sm sm:max-w-md lg:max-w-lg">
+              <div
+                class="aspect-[3/4] bg-surface-container overflow-hidden rounded-xl shadow-xl ring-1 ring-black/[0.06] dark:ring-white/10">
+                <img alt="Grant Chudleigh" class="w-full h-full object-cover object-top" decoding="async"
+                  loading="lazy" src="/grant.jpg" />
               </div>
-              <div class="aspect-video bg-surface-container overflow-hidden rounded-lg">
-                <img alt="Farming Detail" class="w-full h-full object-cover"
-                  data-alt="close up of weathered leather work gloves resting on a rustic wooden fence post with a blurred green paddock background"
-                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPkPQcWmsl3ZFPtuYLoiukDLO6KDWJcThFH6Ryvgfw_QZC6GRRiou162UsKy9Aq_gJrAboDrkLYMzo0juhR_ItR6ondVImTaMczSXqXKLBj0DNACYIa5-a8jSf6Qtb5DI6lK4vrOwS49po-Iazxex3FB9-WBpiz8EfSysgd6WCgtGBXZswXkvrbkizLPt3FHhDzIlWtRVmN77TIlEtyVaoEzA56J5jCkVxwHhNZQm67tITLVh_yj50ScDrZk9uxyVKswjLUtq5-1s" />
-              </div>
-            </div>
-            <div class="pt-8">
-              <div class="aspect-[2/3] bg-surface-container overflow-hidden rounded-lg">
-                <img alt="Grant Chudleigh Heritage" class="w-full h-full object-cover"
-                  data-alt="portrait of a confident man in a brimmed hat looking out over a vast farmland at sunset, professional editorial style"
-                  src="/grant.jpg" />
-              </div>
-            </div>
+            </figure>
           </div>
         </div>
       </div>
     </section>
     <!-- Chud Imports Section -->
-    <section class="py-24 px-8 bg-surface" id="imports">
+    <section class="scroll-mt-24 py-24 px-8 bg-surface" id="imports">
       <div class="max-w-screen-2xl mx-auto">
         <div class="mb-16">
           <span class="font-label text-xs uppercase tracking-[0.2em] text-primary mb-4 block">GLOBAL OPERATIONS</span>
@@ -251,7 +256,7 @@
       </div>
     </section>
     <!-- Commodity Expertise (Bento Grid) -->
-    <section class="py-24 px-8 bg-surface-container-high" id="commodities">
+    <section class="scroll-mt-24 py-24 px-8 bg-surface-container-high" id="commodities">
       <div class="max-w-screen-2xl mx-auto">
         <h2 class="font-headline text-4xl md:text-5xl text-primary mb-12 text-center">Commodity Portfolio &amp;
           Capabilities</h2>
@@ -269,9 +274,9 @@
                   &amp; Maize</li>
               </ul>
             </div>
-            <img alt="Grains"
+            <img alt=""
               class="absolute inset-0 w-full h-full object-cover opacity-10 group-hover:scale-110 transition-transform duration-[2000ms]"
-              data-alt="overhead view of high-quality golden wheat grains and various colorful legumes mixed together in a textured ceramic bowl"
+              loading="lazy" decoding="async"
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxT4-0TL4qbCkUG0R4LaKfP-XQFWu_wlm0cZGxZ3BJN4SlvXw_wxlJhH09q2g5mdmR--11QsNfsSFWSfeMJSZjnF4Xz7YMffYDB9j-wAoLrVejHbdJo8jzCJ6a8qhlFe2NzOxpKxQSzmBNQ00tnouZ7fS4nFceebfbKoqGBkdHKdqXPZgj5TKAa4ytlH5XQE6GyyJH24_0Ic6Yru2_LiX-WllK7BTuMF9IYgv68VoUrRY-Us8TVoxi8-CT9zYRz22NoulYFcFJAEw" />
           </div>
           <div class="bg-primary p-8 flex flex-col justify-end rounded-lg">
@@ -300,13 +305,13 @@
       </div>
     </section>
     <!-- Connections & Distribution -->
-    <section class="py-24 px-8 bg-surface" id="logistics">
+    <section class="scroll-mt-24 py-24 px-8 bg-surface" id="logistics">
       <div class="max-w-screen-2xl mx-auto grid md:grid-cols-2 gap-16 items-center">
         <div class="relative">
           <div
             class="aspect-square bg-surface-container-low rounded-full overflow-hidden border-[16px] border-surface-container-high">
-            <img alt="Trucking Network" class="w-full h-full object-cover"
-              data-alt="large white commercial transport truck driving along a straight highway through a vast arid Australian outback landscape"
+            <img alt="Commercial truck on a highway through the Australian outback" class="w-full h-full object-cover"
+              decoding="async" loading="lazy"
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuDecPyNev8Jc1bJxeip46-wDyapdn8D7Zl69WZgpQ5Gpka6jIjoOSB_fV9FvRwE9paeOEMfuXtB05zIQuMSORQJttfv7cNaz5x-egMX7PF5iO9rLMlegcuzeRyEVZPVkvo60zAlfaQErhtoPyo-fHrdmtJOiBYcmMs8hBXC6NN8aeEJ4JHjuCBHeI9tXZhWduVGqpvx5Idtytrc83tn7ZMPJRbwACyJP9LY_l8kujHkg_fi2YilwmxUOQ82youoyrUis43jjF5d2wY" />
           </div>
           <div
@@ -345,7 +350,7 @@
       </div>
     </section>
     <!-- Contact Section -->
-    <section class="py-24 px-8 bg-surface-container-low" id="contact">
+    <section class="scroll-mt-24 py-24 px-8 bg-surface-container-low" id="contact">
       <div class="max-w-4xl mx-auto text-center mb-16">
         <h2 class="font-headline text-4xl md:text-6xl text-primary mb-4">Start a Conversation</h2>
         <p class="text-on-surface-variant font-light text-lg">Direct inquiries for Grant Chudleigh and Chud Imports.</p>
@@ -396,7 +401,8 @@
           <div>
             <h4 class="font-headline text-2xl text-primary mb-4">Direct Contact</h4>
             <div class="space-y-2">
-              <a class="inline-block text-primary hover:underline underline-offset-4" href="#">chudimports@grantchudley.com</a>
+              <a class="inline-block text-primary hover:underline underline-offset-4"
+                href="mailto:chudimports@grantchudley.com">chudimports@grantchudley.com</a>
             </div>
           </div>
           <div>
@@ -424,15 +430,23 @@
           <a class="opacity-70 hover:text-[#2d4b32] transition-colors" href="#">Terms of Service</a>
         </div>
         <div class="flex flex-col gap-4 font-sans text-xs uppercase tracking-widest">
-          <a class="opacity-70 hover:text-[#2d4b32] transition-colors" href="#">Lachlan Valley Heritage</a>
-          <a class="opacity-70 hover:text-[#2d4b32] transition-colors" href="#">International Logistics</a>
+          <a class="opacity-70 hover:text-[#2d4b32] transition-colors" href="#heritage">Lachlan Valley Heritage</a>
+          <a class="opacity-70 hover:text-[#2d4b32] transition-colors" href="#logistics">International Logistics</a>
         </div>
       </div>
       <div class="font-sans text-xs uppercase tracking-widest opacity-60 text-right md:self-end">
-        © 2024 CHUD IMPORTS. ESTABLISHED LEGACY SINCE 1880.
+        © 2026 CHUD IMPORTS. ESTABLISHED LEGACY SINCE 1880.
       </div>
     </div>
   </footer>
+  <script>
+    document.querySelectorAll("nav details a[href^=\"#\"]").forEach(function (link) {
+      link.addEventListener("click", function () {
+        var details = link.closest("details");
+        if (details) details.removeAttribute("open");
+      });
+    });
+  </script>
 </body>
 
 </html>
