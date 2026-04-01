@@ -1,352 +1,438 @@
 <!DOCTYPE html>
 
-<html class="light" lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>GRANT CHUDLEIGH | Agricultural Legacy &amp; Global Logistics</title>
-<!-- Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6-72,400;6-72,600;6-72,700&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
-<!-- Icons -->
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<script id="tailwind-config">
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            colors: {
-              "on-error-container": "#93000a",
-              "secondary-container": "#fed3c7",
-              "surface-container": "#eeeee9",
-              "on-secondary-fixed": "#2c160e",
-              "secondary-fixed-dim": "#e7bdb1",
-              "surface-container-low": "#f4f4ef",
-              "on-primary-fixed-variant": "#2f4d34",
-              "outline": "#737971",
-              "surface-container-highest": "#e3e3de",
-              "outline-variant": "#c2c8bf",
-              "on-tertiary-fixed-variant": "#354a53",
-              "inverse-on-surface": "#f1f1ec",
-              "on-secondary": "#ffffff",
-              "on-primary-fixed": "#03210c",
-              "surface-tint": "#47664b",
-              "on-secondary-container": "#795950",
-              "tertiary-container": "#324751",
-              "tertiary-fixed-dim": "#b4cad6",
-              "surface-container-high": "#e8e8e3",
-              "surface-bright": "#fafaf5",
-              "error-container": "#ffdad6",
-              "surface-dim": "#dadad5",
-              "on-secondary-fixed-variant": "#5d4037",
-              "tertiary": "#1c313a",
-              "primary-fixed-dim": "#adcfae",
-              "background": "#fafaf5",
-              "on-primary": "#ffffff",
-              "on-primary-container": "#98ba9a",
-              "on-tertiary-container": "#9fb5c0",
-              "on-background": "#1a1c19",
-              "surface-container-lowest": "#ffffff",
-              "error": "#ba1a1a",
-              "primary": "#17341d",
-              "secondary-fixed": "#ffdbd0",
-              "primary-container": "#2d4b32",
-              "surface": "#fafaf5",
-              "on-surface": "#1a1c19",
-              "inverse-surface": "#2f312e",
-              "secondary": "#77574d",
-              "inverse-primary": "#adcfae",
-              "surface-variant": "#e3e3de",
-              "on-tertiary-fixed": "#071e27",
-              "tertiary-fixed": "#cfe6f2",
-              "on-error": "#ffffff",
-              "on-surface-variant": "#424842",
-              "on-tertiary": "#ffffff",
-              "primary-fixed": "#c8ecc9"
-            },
-            fontFamily: {
-              "headline": ["Newsreader", "serif"],
-              "body": ["Work Sans", "sans-serif"],
-              "label": ["Work Sans", "sans-serif"]
-            },
-            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+<html class="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <title>GRANT CHUDLEIGH | Agricultural Legacy &amp; Global Logistics</title>
+  <!-- Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6-72,400;6-72,600;6-72,700&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap"
+    rel="stylesheet" />
+  <!-- Icons -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "on-error-container": "#93000a",
+            "secondary-container": "#fed3c7",
+            "surface-container": "#eeeee9",
+            "on-secondary-fixed": "#2c160e",
+            "secondary-fixed-dim": "#e7bdb1",
+            "surface-container-low": "#f4f4ef",
+            "on-primary-fixed-variant": "#2f4d34",
+            "outline": "#737971",
+            "surface-container-highest": "#e3e3de",
+            "outline-variant": "#c2c8bf",
+            "on-tertiary-fixed-variant": "#354a53",
+            "inverse-on-surface": "#f1f1ec",
+            "on-secondary": "#ffffff",
+            "on-primary-fixed": "#03210c",
+            "surface-tint": "#47664b",
+            "on-secondary-container": "#795950",
+            "tertiary-container": "#324751",
+            "tertiary-fixed-dim": "#b4cad6",
+            "surface-container-high": "#e8e8e3",
+            "surface-bright": "#fafaf5",
+            "error-container": "#ffdad6",
+            "surface-dim": "#dadad5",
+            "on-secondary-fixed-variant": "#5d4037",
+            "tertiary": "#1c313a",
+            "primary-fixed-dim": "#adcfae",
+            "background": "#fafaf5",
+            "on-primary": "#ffffff",
+            "on-primary-container": "#98ba9a",
+            "on-tertiary-container": "#9fb5c0",
+            "on-background": "#1a1c19",
+            "surface-container-lowest": "#ffffff",
+            "error": "#ba1a1a",
+            "primary": "#17341d",
+            "secondary-fixed": "#ffdbd0",
+            "primary-container": "#2d4b32",
+            "surface": "#fafaf5",
+            "on-surface": "#1a1c19",
+            "inverse-surface": "#2f312e",
+            "secondary": "#77574d",
+            "inverse-primary": "#adcfae",
+            "surface-variant": "#e3e3de",
+            "on-tertiary-fixed": "#071e27",
+            "tertiary-fixed": "#cfe6f2",
+            "on-error": "#ffffff",
+            "on-surface-variant": "#424842",
+            "on-tertiary": "#ffffff",
+            "primary-fixed": "#c8ecc9"
           },
+          fontFamily: {
+            "headline": ["Newsreader", "serif"],
+            "body": ["Work Sans", "sans-serif"],
+            "label": ["Work Sans", "sans-serif"]
+          },
+          borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
         },
-      }
-    </script>
-<style>
-      .material-symbols-outlined {
-        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-      }
-      .font-serif { font-family: 'Newsreader', serif; }
-      .font-sans { font-family: 'Work Sans', sans-serif; }
-    </style>
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+
+    .font-serif {
+      font-family: 'Newsreader', serif;
+    }
+
+    .font-sans {
+      font-family: 'Work Sans', sans-serif;
+    }
+  </style>
 </head>
-<body class="bg-background text-on-background font-body selection:bg-primary-container selection:text-on-primary-container">
-<!-- Top Navigation Shell -->
-<nav class="fixed top-0 w-full flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto bg-[#fafaf5]/80 dark:bg-[#1a1c19]/80 backdrop-blur-xl z-50 no-border tonal-shift">
-<div class="font-serif text-xl font-bold uppercase tracking-widest text-[#17341d] dark:text-[#f4f4ef]">
-            GRANT CHUDLEIGH
+
+<body
+  class="bg-background text-on-background font-body selection:bg-primary-container selection:text-on-primary-container">
+  <!-- Top Navigation Shell -->
+  <nav
+    class="fixed top-0 w-full flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto bg-[#fafaf5]/80 dark:bg-[#1a1c19]/80 backdrop-blur-xl z-50 no-border tonal-shift">
+    <div class="font-serif text-xl font-bold uppercase tracking-widest text-[#17341d] dark:text-[#f4f4ef]">
+      GRANT CHUDLEIGH
+    </div>
+    <div class="hidden md:flex items-center gap-x-8 font-serif text-sm tracking-tight">
+      <a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300"
+        href="#heritage">Heritage</a>
+      <a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300"
+        href="#imports">Chud Imports</a>
+      <a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300"
+        href="#commodities">Commodities</a>
+      <a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300"
+        href="#logistics">Logistics</a>
+      <a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300"
+        href="#contact">Contact</a>
+    </div>
+    <div class="md:hidden">
+      <span class="material-symbols-outlined text-primary cursor-pointer">menu</span>
+    </div>
+  </nav>
+  <main>
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-24 pb-16 px-8 overflow-hidden bg-surface">
+      <div class="grid md:grid-cols-12 gap-8 items-center w-full max-w-screen-2xl mx-auto">
+        <div class="md:col-span-7 z-10">
+          <span class="font-label text-xs uppercase tracking-[0.2em] text-primary mb-4 block">ESTABLISHED 1880 | LACHLAN
+            VALLEY</span>
+          <h1 class="font-headline text-5xl md:text-7xl lg:text-8xl text-primary leading-tight mb-8">
+            Grant Chudleigh: <br />Continuing a Legacy of <span class="italic">Agricultural Excellence.</span>
+          </h1>
+          <p class="text-on-surface-variant text-lg md:text-xl max-w-xl mb-12 font-light leading-relaxed">
+            From the rich soils of Forbes to the complex corridors of international logistics, we bridge the gap between
+            regional tradition and global market precision.
+          </p>
+          <div class="flex gap-6">
+            <a class="bg-primary text-on-primary px-8 py-4 font-label text-sm uppercase tracking-widest hover:opacity-90 transition-all rounded-lg"
+              href="#contact">Consult Global Logistics</a>
+            <a class="flex items-center gap-2 border-b-2 border-primary-container py-4 font-label text-sm uppercase tracking-widest text-primary"
+              href="#heritage">Discover Our History</a>
+          </div>
         </div>
-<div class="hidden md:flex items-center gap-x-8 font-serif text-sm tracking-tight">
-<a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300" href="#heritage">Heritage</a>
-<a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300" href="#imports">Chud Imports</a>
-<a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300" href="#commodities">Commodities</a>
-<a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300" href="#logistics">Logistics</a>
-<a class="text-[#17341d]/60 hover:text-[#17341d] hover:opacity-80 transition-opacity duration-300" href="#contact">Contact</a>
-</div>
-<div class="md:hidden">
-<span class="material-symbols-outlined text-primary cursor-pointer">menu</span>
-</div>
-</nav>
-<main>
-<!-- Hero Section -->
-<section class="relative min-h-screen flex items-center pt-24 pb-16 px-8 overflow-hidden bg-surface">
-<div class="grid md:grid-cols-12 gap-8 items-center w-full max-w-screen-2xl mx-auto">
-<div class="md:col-span-7 z-10">
-<span class="font-label text-xs uppercase tracking-[0.2em] text-primary mb-4 block">ESTABLISHED 1880 | LACHLAN VALLEY</span>
-<h1 class="font-headline text-5xl md:text-7xl lg:text-8xl text-primary leading-tight mb-8">
-                        Grant Chudleigh: <br/>Continuing a Legacy of <span class="italic">Agricultural Excellence.</span>
-</h1>
-<p class="text-on-surface-variant text-lg md:text-xl max-w-xl mb-12 font-light leading-relaxed">
-                        From the rich soils of Forbes to the complex corridors of international logistics, we bridge the gap between regional tradition and global market precision.
-                    </p>
-<div class="flex gap-6">
-<a class="bg-primary text-on-primary px-8 py-4 font-label text-sm uppercase tracking-widest hover:opacity-90 transition-all rounded-lg" href="#contact">Consult Global Logistics</a>
-<a class="flex items-center gap-2 border-b-2 border-primary-container py-4 font-label text-sm uppercase tracking-widest text-primary" href="#heritage">Discover Our History</a>
-</div>
-</div>
-<div class="md:col-span-5 relative">
-<div class="aspect-[4/5] bg-surface-container-high overflow-hidden rounded-xl shadow-2xl relative">
-<img alt="Australian Agriculture" class="w-full h-full object-cover grayscale-[0.2] hover:scale-105 transition-transform duration-700" data-alt="dramatic wide-angle shot of a classic green combine harvester in a vast golden wheat field during a misty sunrise in New South Wales" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcqyUif8OrO657sfSs_Cx9sI1Pk6U3UbpWLtM-ex5fEy5Yd5xFtm5eza2WwGc0Ze9DJpt4aay2OO6v64TtOAD132VyPpJlzSdsnH5QyeC26pQTZBXe1I1jzT2wy7DYnzLf4PC6AO0i1YmQVy0k2NNH0AOKAMYh0JAvZAkdJ33EwkAoTXbYwd6E0szX2E8fekhX-dV14o-8E8Ix7cGoTyCAdFdJq8LsYOPgJiG_HBuS_em0rn1ttOY-wwiQPujcFk2b7IF24ZKzD5g"/>
-<div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
-</div>
-<!-- Overlapping Architectural Element -->
-<div class="absolute -bottom-10 -left-10 bg-surface-container-lowest p-8 hidden lg:block rounded-lg shadow-lg">
-<div class="font-serif text-3xl text-primary mb-2">140+ Years</div>
-<div class="font-label text-xs uppercase tracking-widest text-outline">Generational Integrity</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Heritage & History Section -->
-<section class="py-24 px-8 bg-surface-container-low" id="heritage">
-<div class="max-w-screen-2xl mx-auto">
-<div class="grid md:grid-cols-2 gap-16 items-start">
-<div>
-<h2 class="font-headline text-4xl md:text-5xl text-primary mb-8">Lachlan Valley Heritage</h2>
-<div class="space-y-6 text-on-surface-variant leading-relaxed text-lg font-light">
-<p>For five generations, the Chudleigh family has been an integral part of the Australian agrarian landscape. Since 1880, we have cultivated not just the land, but a reputation for unwavering reliability in the face of shifting climates and markets.</p>
-<p>Grant Chudleigh embodies this dual identity: a son of the soil who understands the weight of a harvest, and a seasoned strategist with 35 years of international trade expertise. This unique perspective ensures that every logistical solution we provide is grounded in practical farming reality.</p>
-</div>
-<div class="mt-12 flex items-center gap-4">
-<div class="h-[1px] w-12 bg-primary"></div>
-<span class="font-serif italic text-primary">A Legacy Built on Trust, Since 1880.</span>
-</div>
-</div>
-<div class="grid grid-cols-2 gap-4">
-<div class="space-y-4">
-<div class="aspect-square bg-surface-container overflow-hidden rounded-lg">
-<img alt="Vintage Heritage" class="w-full h-full object-cover" data-alt="vintage sepia-toned black and white photograph of an old farmhouse and wooden barn under a sprawling gum tree in rural Australia" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD90h2y3tOSTT_rD3VXo3rDZHVUHsoWAqMUqr1Ashv02-UQj-vkNt8WrqIvlKfrXoUMzfQHivO-FO8MU6GqzIixLfnL-99MnoI9JshZQCrlmNn_Jh8vNSKeIHbBBsMW9AyPgoZ0hvlookPD61BWz18KjFkqA_7121IfqszvEeBhssDTFtQd3pzwNV3IxNcY_8pnUZDO7KAEvbX8aZhuqJC_Wf0KBB3ZVS2k7n_Aq0ZIvkSnx9fcqW2VIFO-iqEirGOFphqNJNyiJ5A"/>
-</div>
-<div class="aspect-video bg-surface-container overflow-hidden rounded-lg">
-<img alt="Farming Detail" class="w-full h-full object-cover" data-alt="close up of weathered leather work gloves resting on a rustic wooden fence post with a blurred green paddock background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPkPQcWmsl3ZFPtuYLoiukDLO6KDWJcThFH6Ryvgfw_QZC6GRRiou162UsKy9Aq_gJrAboDrkLYMzo0juhR_ItR6ondVImTaMczSXqXKLBj0DNACYIa5-a8jSf6Qtb5DI6lK4vrOwS49po-Iazxex3FB9-WBpiz8EfSysgd6WCgtGBXZswXkvrbkizLPt3FHhDzIlWtRVmN77TIlEtyVaoEzA56J5jCkVxwHhNZQm67tITLVh_yj50ScDrZk9uxyVKswjLUtq5-1s"/>
-</div>
-</div>
-<div class="pt-8">
-<div class="aspect-[2/3] bg-surface-container overflow-hidden rounded-lg">
-<img alt="Grant Chudleigh Heritage" class="w-full h-full object-cover" data-alt="portrait of a confident man in a brimmed hat looking out over a vast farmland at sunset, professional editorial style" src="/grant.jpg"/>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Chud Imports Section -->
-<section class="py-24 px-8 bg-surface" id="imports">
-<div class="max-w-screen-2xl mx-auto">
-<div class="mb-16">
-<span class="font-label text-xs uppercase tracking-[0.2em] text-primary mb-4 block">GLOBAL OPERATIONS</span>
-<h2 class="font-headline text-4xl md:text-6xl text-primary">Chud Imports: <br/><span class="italic">North America to Australia.</span></h2>
-</div>
-<div class="grid md:grid-cols-3 gap-8">
-<!-- Service Card 01 -->
-<div class="p-8 bg-surface-container-low flex flex-col justify-between aspect-square group hover:bg-primary transition-colors duration-500">
-<div>
-<span class="font-headline text-3xl mb-8 block text-primary group-hover:text-on-primary">01</span>
-<h3 class="font-headline text-2xl mb-4 text-primary group-hover:text-on-primary">International Procurement</h3>
-<p class="text-on-surface-variant group-hover:text-on-primary/80 font-light">Direct sourcing of high-spec agricultural machinery and grain handling equipment from premier North American manufacturers.</p>
-</div>
-<span class="material-symbols-outlined text-4xl text-primary group-hover:text-on-primary">filter</span>
-</div>
-<!-- Service Card 02 -->
-<div class="p-8 bg-surface-container-low flex flex-col justify-between aspect-square group hover:bg-primary transition-colors duration-500">
-<div>
-<span class="font-headline text-3xl mb-8 block text-primary group-hover:text-on-primary">02</span>
-<h3 class="font-headline text-2xl mb-4 text-primary group-hover:text-on-primary">Trans-Pacific Logistics</h3>
-<p class="text-on-surface-variant group-hover:text-on-primary/80 font-light">35 years of mastery in shipping, customs, and port-to-paddock delivery across Australia’s East Coast.</p>
-</div>
-<span class="material-symbols-outlined text-4xl text-primary group-hover:text-on-primary">local_shipping</span>
-</div>
-<!-- Service Card 03 -->
-<div class="p-8 bg-surface-container-low flex flex-col justify-between aspect-square group hover:bg-primary transition-colors duration-500">
-<div>
-<span class="font-headline text-3xl mb-8 block text-primary group-hover:text-on-primary">03</span>
-<h3 class="font-headline text-2xl mb-4 text-primary group-hover:text-on-primary">Strategic Consulting</h3>
-<p class="text-on-surface-variant group-hover:text-on-primary/80 font-light">Custom supply chain solutions for large-scale producers, from grain storage design to efficient distribution networks.</p>
-</div>
-<span class="material-symbols-outlined text-4xl text-primary group-hover:text-on-primary">query_stats</span>
-</div>
-</div>
-</div>
-</section>
-<!-- Commodity Expertise (Bento Grid) -->
-<section class="py-24 px-8 bg-surface-container-high" id="commodities">
-<div class="max-w-screen-2xl mx-auto">
-<h2 class="font-headline text-4xl md:text-5xl text-primary mb-12 text-center">Commodity Portfolio &amp; Capabilities</h2>
-<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-auto md:h-[600px]">
-<div class="md:col-span-2 md:row-span-2 bg-surface-container-lowest p-10 flex flex-col justify-center relative overflow-hidden rounded-lg group">
-<div class="z-10">
-<h3 class="font-headline text-3xl text-primary mb-6">Coarse Grains &amp; Pulses</h3>
-<ul class="space-y-3 font-body text-on-surface-variant text-lg">
-<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-secondary rounded-full"></span> Wheat, Barley, &amp; Oats</li>
-<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-secondary rounded-full"></span> Chickpeas &amp; Lentils</li>
-<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-secondary rounded-full"></span> Sorghum &amp; Maize</li>
-</ul>
-</div>
-<img alt="Grains" class="absolute inset-0 w-full h-full object-cover opacity-10 group-hover:scale-110 transition-transform duration-[2000ms]" data-alt="overhead view of high-quality golden wheat grains and various colorful legumes mixed together in a textured ceramic bowl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxT4-0TL4qbCkUG0R4LaKfP-XQFWu_wlm0cZGxZ3BJN4SlvXw_wxlJhH09q2g5mdmR--11QsNfsSFWSfeMJSZjnF4Xz7YMffYDB9j-wAoLrVejHbdJo8jzCJ6a8qhlFe2NzOxpKxQSzmBNQ00tnouZ7fS4nFceebfbKoqGBkdHKdqXPZgj5TKAa4ytlH5XQE6GyyJH24_0Ic6Yru2_LiX-WllK7BTuMF9IYgv68VoUrRY-Us8TVoxi8-CT9zYRz22NoulYFcFJAEw"/>
-</div>
-<div class="bg-primary p-8 flex flex-col justify-end rounded-lg">
-<span class="material-symbols-outlined text-on-primary text-3xl mb-4" data-weight="fill">inventory_2</span>
-<h4 class="font-label text-sm text-on-primary uppercase tracking-widest">Storage Excellence</h4>
-<p class="text-on-primary/70 text-xs mt-2">Silo Management &amp; Bulk Handling</p>
-</div>
-<div class="bg-secondary p-8 flex flex-col justify-end rounded-lg">
-<span class="material-symbols-outlined text-on-secondary text-3xl mb-4" data-weight="fill">precision_manufacturing</span>
-<h4 class="font-label text-sm text-on-secondary uppercase tracking-widest">Processing</h4>
-<p class="text-on-secondary/70 text-xs mt-2">Seed Cleaning &amp; Oil Extraction</p>
-</div>
-<div class="md:col-span-2 bg-tertiary p-8 flex items-center justify-between rounded-lg">
-<div class="text-on-tertiary">
-<h4 class="font-headline text-2xl mb-2">Livestock Logistics</h4>
-<p class="font-body text-sm text-on-tertiary/70">Expert handling of Beef, Lamb, and Wool across regional networks.</p>
-</div>
-<div class="flex gap-4">
-<span class="material-symbols-outlined text-4xl text-tertiary-fixed">agriculture</span>
-<span class="material-symbols-outlined text-4xl text-tertiary-fixed">stabilization</span>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Connections & Distribution -->
-<section class="py-24 px-8 bg-surface" id="logistics">
-<div class="max-w-screen-2xl mx-auto grid md:grid-cols-2 gap-16 items-center">
-<div class="relative">
-<div class="aspect-square bg-surface-container-low rounded-full overflow-hidden border-[16px] border-surface-container-high">
-<img alt="Trucking Network" class="w-full h-full object-cover" data-alt="large white commercial transport truck driving along a straight highway through a vast arid Australian outback landscape" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDecPyNev8Jc1bJxeip46-wDyapdn8D7Zl69WZgpQ5Gpka6jIjoOSB_fV9FvRwE9paeOEMfuXtB05zIQuMSORQJttfv7cNaz5x-egMX7PF5iO9rLMlegcuzeRyEVZPVkvo60zAlfaQErhtoPyo-fHrdmtJOiBYcmMs8hBXC6NN8aeEJ4JHjuCBHeI9tXZhWduVGqpvx5Idtytrc83tn7ZMPJRbwACyJP9LY_l8kujHkg_fi2YilwmxUOQ82youoyrUis43jjF5d2wY"/>
-</div>
-<div class="absolute top-0 right-0 bg-primary-container text-on-primary-container p-6 rounded-lg max-w-[200px] shadow-xl">
-<span class="font-label text-[10px] uppercase tracking-widest block mb-2">Trucking Network</span>
-<p class="font-serif text-sm italic">Direct distribution from regional hubs to major ports.</p>
-</div>
-</div>
-<div>
-<span class="font-label text-xs uppercase tracking-[0.2em] text-primary mb-4 block">INTEGRATED NETWORK</span>
-<h2 class="font-headline text-4xl md:text-5xl text-primary mb-8">Paddock to Port <br/>Precision.</h2>
-<p class="text-on-surface-variant text-lg leading-relaxed mb-8 font-light">
-                        Our distribution network is the lifeblood of Chud Imports. We don't just move goods; we manage a comprehensive ecosystem of trucking partners, high-capacity storage facilities, and processing plants strategically located across the Lachlan Valley and the East Coast.
-                    </p>
-<div class="space-y-6">
-<div class="flex gap-4 items-start">
-<span class="material-symbols-outlined text-primary mt-1">location_on</span>
-<div>
-<h4 class="font-bold text-primary">Forbes, NSW Hub</h4>
-<p class="text-on-surface-variant text-sm">Our central staging and storage operation for regional commodities.</p>
-</div>
-</div>
-<div class="flex gap-4 items-start">
-<span class="material-symbols-outlined text-primary mt-1">alt_route</span>
-<div>
-<h4 class="font-bold text-primary">East Coast Corridors</h4>
-<p class="text-on-surface-variant text-sm">Direct lines to major ports for international export and North American import intake.</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Contact Section -->
-<section class="py-24 px-8 bg-surface-container-low" id="contact">
-<div class="max-w-4xl mx-auto text-center mb-16">
-<h2 class="font-headline text-4xl md:text-6xl text-primary mb-4">Start a Conversation</h2>
-<p class="text-on-surface-variant font-light text-lg">Direct inquiries for Grant Chudleigh and Chud Imports.</p>
-</div>
-<div class="max-w-screen-xl mx-auto grid md:grid-cols-2 gap-12">
-<div class="bg-surface-container-lowest p-10 rounded-xl shadow-sm">
-<form class="space-y-8">
-<div class="relative">
-<label class="font-label text-[10px] uppercase tracking-widest text-outline absolute -top-2 left-2 bg-surface-container-lowest px-2">Your Name</label>
-<input class="w-full bg-transparent border-0 border-b border-outline/30 focus:ring-0 focus:border-primary py-4 px-2 placeholder:text-outline-variant font-body" placeholder="Mr. James Archer" type="text"/>
-</div>
-<div class="relative">
-<label class="font-label text-[10px] uppercase tracking-widest text-outline absolute -top-2 left-2 bg-surface-container-lowest px-2">Business Email</label>
-<input class="w-full bg-transparent border-0 border-b border-outline/30 focus:ring-0 focus:border-primary py-4 px-2 placeholder:text-outline-variant font-body" placeholder="james@agriholdings.com" type="email"/>
-</div>
-<div class="relative">
-<label class="font-label text-[10px] uppercase tracking-widest text-outline absolute -top-2 left-2 bg-surface-container-lowest px-2">Inquiry Details</label>
-<textarea class="w-full bg-transparent border-0 border-b border-outline/30 focus:ring-0 focus:border-primary py-4 px-2 placeholder:text-outline-variant font-body" placeholder="Discuss grain handling logistics for the upcoming season..." rows="4"></textarea>
-</div>
-<button class="w-full bg-primary text-on-primary py-5 rounded-lg font-label text-sm uppercase tracking-widest hover:bg-primary-container transition-all">Submit Inquiry</button>
-</form>
-</div>
-<div class="flex flex-col justify-center space-y-12 pl-0 md:pl-12">
-<div>
-<h4 class="font-headline text-2xl text-primary mb-4">Regional Office</h4>
-<p class="text-on-surface-variant leading-relaxed">
-                            Forbes, NSW 2871<br/>
-                            Lachlan Valley, Australia
-                        </p>
-</div>
-<div>
-<h4 class="font-headline text-2xl text-primary mb-4">Direct Contact</h4>
-<div class="space-y-2">
-<a class="block text-primary hover:underline underline-offset-4" href="#">grant.chudleigh@chudimports.com.au</a>
-<a class="block text-primary hover:underline underline-offset-4" href="#">+61 412 345 678</a>
-</div>
-</div>
-<div>
-<h4 class="font-headline text-2xl text-primary mb-4">Global Trade Desk</h4>
-<p class="text-on-surface-variant text-sm italic">Available Mon—Fri: 8am - 6pm AEST</p>
-</div>
-</div>
-</div>
-</section>
-</main>
-<!-- Footer Shell -->
-<footer class="bg-[#f4f4ef] dark:bg-[#1c313a] text-[#17341d] dark:text-[#fafaf5] full-width py-16 px-8">
-<div class="max-w-screen-2xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12 w-full">
-<div class="space-y-4">
-<div class="font-serif text-lg font-bold text-[#17341d] dark:text-[#fafaf5]">
-                    GRANT CHUDLEIGH
-                </div>
-<p class="font-sans text-xs uppercase tracking-widest max-w-xs opacity-70">
-                    BRIDGING CONTINENTS, <br/>HARVESTING EXCELLENCE.
-                </p>
-</div>
-<div class="grid grid-cols-2 gap-12">
-<div class="flex flex-col gap-4 font-sans text-xs uppercase tracking-widest">
-<a class="opacity-70 hover:text-[#2d4b32] transition-colors" href="#">Privacy Policy</a>
-<a class="opacity-70 hover:text-[#2d4b32] transition-colors" href="#">Terms of Service</a>
-</div>
-<div class="flex flex-col gap-4 font-sans text-xs uppercase tracking-widest">
-<a class="opacity-70 hover:text-[#2d4b32] transition-colors" href="#">Lachlan Valley Heritage</a>
-<a class="opacity-70 hover:text-[#2d4b32] transition-colors" href="#">International Logistics</a>
-</div>
-</div>
-<div class="font-sans text-xs uppercase tracking-widest opacity-60 text-right md:self-end">
-                © 2024 CHUD IMPORTS. ESTABLISHED LEGACY SINCE 1880.
+        <div class="md:col-span-5 relative">
+          <div class="aspect-[4/5] bg-surface-container-high overflow-hidden rounded-xl shadow-2xl relative">
+            <img alt="Australian Agriculture"
+              class="w-full h-full object-cover grayscale-[0.2] hover:scale-105 transition-transform duration-700"
+              data-alt="dramatic wide-angle shot of a classic green combine harvester in a vast golden wheat field during a misty sunrise in New South Wales"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcqyUif8OrO657sfSs_Cx9sI1Pk6U3UbpWLtM-ex5fEy5Yd5xFtm5eza2WwGc0Ze9DJpt4aay2OO6v64TtOAD132VyPpJlzSdsnH5QyeC26pQTZBXe1I1jzT2wy7DYnzLf4PC6AO0i1YmQVy0k2NNH0AOKAMYh0JAvZAkdJ33EwkAoTXbYwd6E0szX2E8fekhX-dV14o-8E8Ix7cGoTyCAdFdJq8LsYOPgJiG_HBuS_em0rn1ttOY-wwiQPujcFk2b7IF24ZKzD5g" />
+            <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+          </div>
+          <!-- Overlapping Architectural Element -->
+          <div
+            class="absolute -bottom-10 -left-10 bg-surface-container-lowest p-8 hidden lg:block rounded-lg shadow-lg">
+            <div class="font-serif text-3xl text-primary mb-2">140+ Years</div>
+            <div class="font-label text-xs uppercase tracking-widest text-outline">Generational Integrity</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Heritage & History Section -->
+    <section class="py-24 px-8 bg-surface-container-low" id="heritage">
+      <div class="max-w-screen-2xl mx-auto">
+        <div class="grid md:grid-cols-2 gap-16 items-start">
+          <div>
+            <h2 class="font-headline text-4xl md:text-5xl text-primary mb-8">Lachlan Valley Heritage</h2>
+            <div class="space-y-6 text-on-surface-variant leading-relaxed text-lg font-light">
+              <p>For five generations, the Chudleigh family has been an integral part of the Australian agrarian
+                landscape. Since 1880, we have cultivated not just the land, but a reputation for unwavering reliability
+                in the face of shifting climates and markets.</p>
+              <p>Grant Chudleigh embodies this dual identity: a son of the soil who understands the weight of a harvest,
+                and a seasoned strategist with 35 years of international trade expertise. This unique perspective
+                ensures that every logistical solution we provide is grounded in practical farming reality.</p>
             </div>
-</div>
-</footer>
-</body></html>
+            <div class="mt-12 flex items-center gap-4">
+              <div class="h-[1px] w-12 bg-primary"></div>
+              <span class="font-serif italic text-primary">A Legacy Built on Trust, Since 1880.</span>
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <div class="space-y-4">
+              <div class="aspect-square bg-surface-container overflow-hidden rounded-lg">
+                <img alt="Vintage Heritage" class="w-full h-full object-cover"
+                  data-alt="vintage sepia-toned black and white photograph of an old farmhouse and wooden barn under a sprawling gum tree in rural Australia"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuD90h2y3tOSTT_rD3VXo3rDZHVUHsoWAqMUqr1Ashv02-UQj-vkNt8WrqIvlKfrXoUMzfQHivO-FO8MU6GqzIixLfnL-99MnoI9JshZQCrlmNn_Jh8vNSKeIHbBBsMW9AyPgoZ0hvlookPD61BWz18KjFkqA_7121IfqszvEeBhssDTFtQd3pzwNV3IxNcY_8pnUZDO7KAEvbX8aZhuqJC_Wf0KBB3ZVS2k7n_Aq0ZIvkSnx9fcqW2VIFO-iqEirGOFphqNJNyiJ5A" />
+              </div>
+              <div class="aspect-video bg-surface-container overflow-hidden rounded-lg">
+                <img alt="Farming Detail" class="w-full h-full object-cover"
+                  data-alt="close up of weathered leather work gloves resting on a rustic wooden fence post with a blurred green paddock background"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPkPQcWmsl3ZFPtuYLoiukDLO6KDWJcThFH6Ryvgfw_QZC6GRRiou162UsKy9Aq_gJrAboDrkLYMzo0juhR_ItR6ondVImTaMczSXqXKLBj0DNACYIa5-a8jSf6Qtb5DI6lK4vrOwS49po-Iazxex3FB9-WBpiz8EfSysgd6WCgtGBXZswXkvrbkizLPt3FHhDzIlWtRVmN77TIlEtyVaoEzA56J5jCkVxwHhNZQm67tITLVh_yj50ScDrZk9uxyVKswjLUtq5-1s" />
+              </div>
+            </div>
+            <div class="pt-8">
+              <div class="aspect-[2/3] bg-surface-container overflow-hidden rounded-lg">
+                <img alt="Grant Chudleigh Heritage" class="w-full h-full object-cover"
+                  data-alt="portrait of a confident man in a brimmed hat looking out over a vast farmland at sunset, professional editorial style"
+                  src="/grant.jpg" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Chud Imports Section -->
+    <section class="py-24 px-8 bg-surface" id="imports">
+      <div class="max-w-screen-2xl mx-auto">
+        <div class="mb-16">
+          <span class="font-label text-xs uppercase tracking-[0.2em] text-primary mb-4 block">GLOBAL OPERATIONS</span>
+          <h2 class="font-headline text-4xl md:text-6xl text-primary">Chud Imports: <br /><span class="italic">North
+              America to Australia.</span></h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Service Card 01 -->
+          <div
+            class="p-8 bg-surface-container-low flex flex-col justify-between aspect-square group hover:bg-primary transition-colors duration-500">
+            <div>
+              <span class="font-headline text-3xl mb-8 block text-primary group-hover:text-on-primary">01</span>
+              <h3 class="font-headline text-2xl mb-4 text-primary group-hover:text-on-primary">International Procurement
+              </h3>
+              <p class="text-on-surface-variant group-hover:text-on-primary/80 font-light">Direct sourcing of high-spec
+                agricultural machinery and grain handling equipment from premier North American manufacturers.</p>
+            </div>
+            <span class="material-symbols-outlined text-4xl text-primary group-hover:text-on-primary">filter</span>
+          </div>
+          <!-- Service Card 02 -->
+          <div
+            class="p-8 bg-surface-container-low flex flex-col justify-between aspect-square group hover:bg-primary transition-colors duration-500">
+            <div>
+              <span class="font-headline text-3xl mb-8 block text-primary group-hover:text-on-primary">02</span>
+              <h3 class="font-headline text-2xl mb-4 text-primary group-hover:text-on-primary">Trans-Pacific Logistics
+              </h3>
+              <p class="text-on-surface-variant group-hover:text-on-primary/80 font-light">35 years of mastery in
+                shipping, customs, and port-to-paddock delivery across Australia’s East Coast.</p>
+            </div>
+            <span
+              class="material-symbols-outlined text-4xl text-primary group-hover:text-on-primary">local_shipping</span>
+          </div>
+          <!-- Service Card 03 -->
+          <div
+            class="p-8 bg-surface-container-low flex flex-col justify-between aspect-square group hover:bg-primary transition-colors duration-500">
+            <div>
+              <span class="font-headline text-3xl mb-8 block text-primary group-hover:text-on-primary">03</span>
+              <h3 class="font-headline text-2xl mb-4 text-primary group-hover:text-on-primary">Strategic Consulting</h3>
+              <p class="text-on-surface-variant group-hover:text-on-primary/80 font-light">Custom supply chain solutions
+                for large-scale producers, from grain storage design to efficient distribution networks.</p>
+            </div>
+            <span class="material-symbols-outlined text-4xl text-primary group-hover:text-on-primary">query_stats</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Commodity Expertise (Bento Grid) -->
+    <section class="py-24 px-8 bg-surface-container-high" id="commodities">
+      <div class="max-w-screen-2xl mx-auto">
+        <h2 class="font-headline text-4xl md:text-5xl text-primary mb-12 text-center">Commodity Portfolio &amp;
+          Capabilities</h2>
+        <div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-auto md:h-[600px]">
+          <div
+            class="md:col-span-2 md:row-span-2 bg-surface-container-lowest p-10 flex flex-col justify-center relative overflow-hidden rounded-lg group">
+            <div class="z-10">
+              <h3 class="font-headline text-3xl text-primary mb-6">Coarse Grains &amp; Pulses</h3>
+              <ul class="space-y-3 font-body text-on-surface-variant text-lg">
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-secondary rounded-full"></span> Wheat,
+                  Barley, &amp; Oats</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-secondary rounded-full"></span>
+                  Chickpeas &amp; Lentils</li>
+                <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-secondary rounded-full"></span> Sorghum
+                  &amp; Maize</li>
+              </ul>
+            </div>
+            <img alt="Grains"
+              class="absolute inset-0 w-full h-full object-cover opacity-10 group-hover:scale-110 transition-transform duration-[2000ms]"
+              data-alt="overhead view of high-quality golden wheat grains and various colorful legumes mixed together in a textured ceramic bowl"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxT4-0TL4qbCkUG0R4LaKfP-XQFWu_wlm0cZGxZ3BJN4SlvXw_wxlJhH09q2g5mdmR--11QsNfsSFWSfeMJSZjnF4Xz7YMffYDB9j-wAoLrVejHbdJo8jzCJ6a8qhlFe2NzOxpKxQSzmBNQ00tnouZ7fS4nFceebfbKoqGBkdHKdqXPZgj5TKAa4ytlH5XQE6GyyJH24_0Ic6Yru2_LiX-WllK7BTuMF9IYgv68VoUrRY-Us8TVoxi8-CT9zYRz22NoulYFcFJAEw" />
+          </div>
+          <div class="bg-primary p-8 flex flex-col justify-end rounded-lg">
+            <span class="material-symbols-outlined text-on-primary text-3xl mb-4" data-weight="fill">inventory_2</span>
+            <h4 class="font-label text-sm text-on-primary uppercase tracking-widest">Storage Excellence</h4>
+            <p class="text-on-primary/70 text-xs mt-2">Silo Management &amp; Bulk Handling</p>
+          </div>
+          <div class="bg-secondary p-8 flex flex-col justify-end rounded-lg">
+            <span class="material-symbols-outlined text-on-secondary text-3xl mb-4"
+              data-weight="fill">precision_manufacturing</span>
+            <h4 class="font-label text-sm text-on-secondary uppercase tracking-widest">Processing</h4>
+            <p class="text-on-secondary/70 text-xs mt-2">Seed Cleaning &amp; Oil Extraction</p>
+          </div>
+          <div class="md:col-span-2 bg-tertiary p-8 flex items-center justify-between rounded-lg">
+            <div class="text-on-tertiary">
+              <h4 class="font-headline text-2xl mb-2">Livestock Logistics</h4>
+              <p class="font-body text-sm text-on-tertiary/70">Expert handling of Beef, Lamb, and Wool across regional
+                networks.</p>
+            </div>
+            <div class="flex gap-4">
+              <span class="material-symbols-outlined text-4xl text-tertiary-fixed">agriculture</span>
+              <span class="material-symbols-outlined text-4xl text-tertiary-fixed">stabilization</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Connections & Distribution -->
+    <section class="py-24 px-8 bg-surface" id="logistics">
+      <div class="max-w-screen-2xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+        <div class="relative">
+          <div
+            class="aspect-square bg-surface-container-low rounded-full overflow-hidden border-[16px] border-surface-container-high">
+            <img alt="Trucking Network" class="w-full h-full object-cover"
+              data-alt="large white commercial transport truck driving along a straight highway through a vast arid Australian outback landscape"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDecPyNev8Jc1bJxeip46-wDyapdn8D7Zl69WZgpQ5Gpka6jIjoOSB_fV9FvRwE9paeOEMfuXtB05zIQuMSORQJttfv7cNaz5x-egMX7PF5iO9rLMlegcuzeRyEVZPVkvo60zAlfaQErhtoPyo-fHrdmtJOiBYcmMs8hBXC6NN8aeEJ4JHjuCBHeI9tXZhWduVGqpvx5Idtytrc83tn7ZMPJRbwACyJP9LY_l8kujHkg_fi2YilwmxUOQ82youoyrUis43jjF5d2wY" />
+          </div>
+          <div
+            class="absolute top-0 right-0 bg-primary-container text-on-primary-container p-6 rounded-lg max-w-[200px] shadow-xl">
+            <span class="font-label text-[10px] uppercase tracking-widest block mb-2">Trucking Network</span>
+            <p class="font-serif text-sm italic">Direct distribution from regional hubs to major ports.</p>
+          </div>
+        </div>
+        <div>
+          <span class="font-label text-xs uppercase tracking-[0.2em] text-primary mb-4 block">INTEGRATED NETWORK</span>
+          <h2 class="font-headline text-4xl md:text-5xl text-primary mb-8">Paddock to Port <br />Precision.</h2>
+          <p class="text-on-surface-variant text-lg leading-relaxed mb-8 font-light">
+            Our distribution network is the lifeblood of Chud Imports. We don't just move goods; we manage a
+            comprehensive ecosystem of trucking partners, high-capacity storage facilities, and processing plants
+            strategically located across the Lachlan Valley and the East Coast.
+          </p>
+          <div class="space-y-6">
+            <div class="flex gap-4 items-start">
+              <span class="material-symbols-outlined text-primary mt-1">location_on</span>
+              <div>
+                <h4 class="font-bold text-primary">Forbes, NSW Hub</h4>
+                <p class="text-on-surface-variant text-sm">Our central staging and storage operation for regional
+                  commodities.</p>
+              </div>
+            </div>
+            <div class="flex gap-4 items-start">
+              <span class="material-symbols-outlined text-primary mt-1">alt_route</span>
+              <div>
+                <h4 class="font-bold text-primary">East Coast Corridors</h4>
+                <p class="text-on-surface-variant text-sm">Direct lines to major ports for international export and
+                  North American import intake.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Section -->
+    <section class="py-24 px-8 bg-surface-container-low" id="contact">
+      <div class="max-w-4xl mx-auto text-center mb-16">
+        <h2 class="font-headline text-4xl md:text-6xl text-primary mb-4">Start a Conversation</h2>
+        <p class="text-on-surface-variant font-light text-lg">Direct inquiries for Grant Chudleigh and Chud Imports.</p>
+      </div>
+      <!-- Contact form omitted on static site (no backend); restore when wired up. -->
+      <div class="max-w-screen-xl mx-auto">
+        <!--
+        <div class="bg-surface-container-lowest p-10 rounded-xl shadow-sm">
+          <form class="space-y-8">
+            <div class="relative">
+              <label
+                class="font-label text-[10px] uppercase tracking-widest text-outline absolute -top-2 left-2 bg-surface-container-lowest px-2">Your
+                Name</label>
+              <input
+                class="w-full bg-transparent border-0 border-b border-outline/30 focus:ring-0 focus:border-primary py-4 px-2 placeholder:text-outline-variant font-body"
+                placeholder="Mr. James Archer" type="text" />
+            </div>
+            <div class="relative">
+              <label
+                class="font-label text-[10px] uppercase tracking-widest text-outline absolute -top-2 left-2 bg-surface-container-lowest px-2">Business
+                Email</label>
+              <input
+                class="w-full bg-transparent border-0 border-b border-outline/30 focus:ring-0 focus:border-primary py-4 px-2 placeholder:text-outline-variant font-body"
+                placeholder="james@agriholdings.com" type="email" />
+            </div>
+            <div class="relative">
+              <label
+                class="font-label text-[10px] uppercase tracking-widest text-outline absolute -top-2 left-2 bg-surface-container-lowest px-2">Inquiry
+                Details</label>
+              <textarea
+                class="w-full bg-transparent border-0 border-b border-outline/30 focus:ring-0 focus:border-primary py-4 px-2 placeholder:text-outline-variant font-body"
+                placeholder="Discuss grain handling logistics for the upcoming season..." rows="4"></textarea>
+            </div>
+            <button
+              class="w-full bg-primary text-on-primary py-5 rounded-lg font-label text-sm uppercase tracking-widest hover:bg-primary-container transition-all">Submit
+              Inquiry</button>
+          </form>
+        </div>
+        -->
+        <div class="flex flex-col justify-center items-center text-center space-y-12 max-w-xl mx-auto">
+          <div>
+            <h4 class="font-headline text-2xl text-primary mb-4">Regional Office</h4>
+            <p class="text-on-surface-variant leading-relaxed">
+              Forbes, NSW 2871<br />
+              Lachlan Valley, Australia
+            </p>
+          </div>
+          <div>
+            <h4 class="font-headline text-2xl text-primary mb-4">Direct Contact</h4>
+            <div class="space-y-2">
+              <a class="inline-block text-primary hover:underline underline-offset-4" href="#">chudimports@grantchudley.com</a>
+            </div>
+          </div>
+          <div>
+            <h4 class="font-headline text-2xl text-primary mb-4">Global Trade Desk</h4>
+            <p class="text-on-surface-variant text-sm italic">Available Mon—Fri: 8am - 6pm AEST</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Footer Shell -->
+  <footer class="bg-[#f4f4ef] dark:bg-[#1c313a] text-[#17341d] dark:text-[#fafaf5] full-width py-16 px-8">
+    <div class="max-w-screen-2xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12 w-full">
+      <div class="space-y-4">
+        <div class="font-serif text-lg font-bold text-[#17341d] dark:text-[#fafaf5]">
+          GRANT CHUDLEIGH
+        </div>
+        <p class="font-sans text-xs uppercase tracking-widest max-w-xs opacity-70">
+          BRIDGING CONTINENTS, <br />HARVESTING EXCELLENCE.
+        </p>
+      </div>
+      <div class="grid grid-cols-2 gap-12">
+        <div class="flex flex-col gap-4 font-sans text-xs uppercase tracking-widest">
+          <a class="opacity-70 hover:text-[#2d4b32] transition-colors" href="#">Privacy Policy</a>
+          <a class="opacity-70 hover:text-[#2d4b32] transition-colors" href="#">Terms of Service</a>
+        </div>
+        <div class="flex flex-col gap-4 font-sans text-xs uppercase tracking-widest">
+          <a class="opacity-70 hover:text-[#2d4b32] transition-colors" href="#">Lachlan Valley Heritage</a>
+          <a class="opacity-70 hover:text-[#2d4b32] transition-colors" href="#">International Logistics</a>
+        </div>
+      </div>
+      <div class="font-sans text-xs uppercase tracking-widest opacity-60 text-right md:self-end">
+        © 2024 CHUD IMPORTS. ESTABLISHED LEGACY SINCE 1880.
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
